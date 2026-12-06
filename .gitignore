@@ -1,0 +1,18 @@
+# Virtual environment
+.venv/
+
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local secrets & env
+.env
+config/.env
+
+# Test / editor / OS artifacts
+.pytest_cache/
+.ruff_cache/
+.coverage
+.DS_Store
+Thumbs.db
